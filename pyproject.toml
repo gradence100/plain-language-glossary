@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "plain-language-glossary"
+version = "1.0.0"
+description = "Stop talking in black jargon. Start talking in plain language. A CLI tool to look up, search, list, and export plain-language definitions from a markdown glossary."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
